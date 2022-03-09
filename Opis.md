@@ -15,7 +15,8 @@ Dwie opcje: edycja i podglad
 
 Schemat bazy danych
 
-![image](https://user-images.githubusercontent.com/87563718/156586226-1bb15342-ab60-43c5-977d-35d1715afa54.png)
+![image](https://user-images.githubusercontent.com/87563718/157507575-cfc73c13-089e-4986-b118-012b2930a6cb.png)
+
 
 
 
