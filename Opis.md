@@ -4,16 +4,15 @@
 4. Języki programowania i użyte technologie: Python(Django), PostgreSQL
 
 --------------------------------------
-Okres budzetu: jeden miesiac
 Jedna kwota na dany okres
-Ustalenie ram na poszczegolne kategorie
-Deafaultowe kategorie + mozliwosc tworzenia customowych kategorii
-Jeden wydatek = jedna kategoria
+Deafaultowe kategorie + mozliwosc tworzenia wlasnych kategorii
+Mozliwosc zagniezdzania kategorii
+Jeden wydatek/wplyw = jedna kategoria
 System rejestracji uzytkownikow 
 Jeden uzytkownik = wiele budzetow
-Dwie opcje: edycja i podglad 
+Rozne role (Wlasciciel, Odczyt, Edycja)
 
-Schemat bazy danych
+
 
 
 
