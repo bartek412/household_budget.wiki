@@ -12,6 +12,8 @@ System rejestracji uzytkownikow
 Jeden uzytkownik = wiele budzetow
 Rozne role (Wlasciciel, Odczyt, Edycja)
 
+alt+cmd+l - reformat code in pycharm
+
 
 
 
